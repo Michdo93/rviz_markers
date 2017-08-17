@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <launch>
-  <include file="$(find haro_description)/launch/main_with_person.launch"/>
+  <include file="$(find haro_description)/launch/main.launch"/>
   <include file="$(find haro_description)/launch/haro_overlay_complete_demo.launch"/>
   <include file="$(find haro_description)/launch/rviz_haro_overlay.launch"/>
   <include file="$(find haro_description)/launch/move_standing_person_circles.launch"/>
